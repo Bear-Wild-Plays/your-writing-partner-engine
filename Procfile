@@ -1,1 +1,1 @@
-web: python3 -m http.server $PORT --directory public
+web: python3 serve_app.py
