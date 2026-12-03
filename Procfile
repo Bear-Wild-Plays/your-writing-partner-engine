@@ -1,1 +1,1 @@
-web: npx serve public -p $PORT
+web: python3 -m http.server $PORT --directory public
